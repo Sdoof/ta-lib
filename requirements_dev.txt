@@ -1,4 +1,4 @@
 -r requirements.txt
 beautifulsoup4==4.6.0
-mistune==0.8.3
+mistune==3.2.1
 Pygments==2.2.0
